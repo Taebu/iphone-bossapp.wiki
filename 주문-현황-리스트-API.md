@@ -1,12 +1,17 @@
-url
- https://img.cashq.co.kr/api/get_order.php
-메소드
+1. API 기본 정보
 
-GET 방식 
-param
+API 명	|메서드	|인증	|요청 URL	|출력 포맷|	설명
+--|--|--|--|--|--
+주문현황|GET|-| http(s)://img.cashq.co.kr/api/get_order.php | JSON | 주문 정보 출력
+주문승인|GET|-| http(s)://img.cashq.co.kr/api/set_order.php | JSON | 주문 승인 가부 여부 정보 출력
 
-name|설명|상세설명
---|--|--
+
+2. 요청 변수
+
+2.1. 주문현황
+
+요청 변수명 | 타입 | 필수 여부 |	기본값	|설명
+--|--|--|--|--
  id| 상점 아이디 |예시 B0084702 
  status| order_waiting, in_process, ordered|
  
@@ -20,3 +25,5 @@ name|설명|상세설명
 주문현황(*주문됨)| ordered| 주문이 끝난 것 
 
 * status는 미구현 차후 구현 할 것으로 생각함. 아직 고정된 것이 아니라 적절한 용어가 있으면 바꿀 생각
+
+2.2. 주문승인
