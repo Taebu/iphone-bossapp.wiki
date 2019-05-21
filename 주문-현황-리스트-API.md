@@ -14,7 +14,7 @@ API 명	|메서드	|인증	|요청 URL	|출력 포맷|	설명
 
 요청 변수명 | 타입 | 필수 여부 |	기본값	|설명
 --|--|--|--|--
- id| 상점 아이디 |예시 B0084702 
+ scode| 상점 아이디 |예시 B0084702 
  status| order_waiting, in_process, ordered|
  
 
@@ -40,7 +40,7 @@ API 명	|메서드	|인증	|요청 URL	|출력 포맷|	설명
 
 요청 변수명 | 타입 | 필수 여부 |	기본값	|설명
 --|--|--|--|--
- scode| 상점 아이디 |Y| |예시 B0084702 , id (2.1.id와 같은 것)
+ scode| 상점 아이디 |Y| |예시 B0084702 , scode (2.1.scode와 같은 것)
  ti_token| 발생한 토큰아이디|Y |
 mb_hp|조회한 핸드폰 번호 |Y |
 ti_type|android, iphone|Y |android| 아이폰인지 안드로이드 인지 키 구분을 합니다.
@@ -50,5 +50,5 @@ ti_type|android, iphone|Y |android| 아이폰인지 안드로이드 인지 키 �
 
 요청 변수명 | 타입 | 필수 여부 |	기본값	|설명
 --|--|--|--|--
- mb_id| 상점 아이디 |Y| |예시 B0084702 , id (2.1.id와 같은 것)
+ scode| 상점 아이디 |Y| |예시 B0084702 , scode (2.1.scode와 같은 것) 
  mb_password| 상점 비밀번호|Y |
