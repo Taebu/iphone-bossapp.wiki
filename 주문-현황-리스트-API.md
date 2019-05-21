@@ -4,8 +4,7 @@ API 명	|메서드	|인증	|요청 URL	|출력 포맷|	설명
 --|--|--|--|--|--
 주문현황|GET|-| http(s)://img.cashq.co.kr/api/get_order.php | JSON | 주문 정보 출력
 주문승인|GET|-| http(s)://img.cashq.co.kr/api/set_order.php | JSON | 주문 승인 가부 여부 정보 출력
-토큰기록|POST|-| https://img.cashq.co.kr/api/token/set_token.php | JSON | 토큰 기록
-https://img.cashq.co.kr/api/set_order.php
+토큰기록|POST|-|https://img.cashq.co.kr/api/token/set_token.php | JSON | 토큰 기록
 
 ## 2. 요청 변수
 
@@ -30,16 +29,16 @@ https://img.cashq.co.kr/api/set_order.php
 ### 2.2. 주문승인
 요청 변수명 | 타입 | 필수 여부 |	기본값	|설명
 --|--|--|--|--
- seq| 주문 테이블 번호 |cashq.ordtake.seq 
- exam_num1| 주문승인 = 1, 주문 거부 = 2| 0
- exam_num2| 주문승인 여부에 따른 값 |
- Tradeid| 거래번호|
+ seq| 주문 테이블 번호 |Y||cashq.ordtake.seq 
+ exam_num1| 주문승인 = 1, 주문 거부 = 2|Y|0
+ exam_num2| 주문승인 여부에 따른 값 |Y|
+ Tradeid| 거래번호|Y|
 
 ### 2.3. 토큰 기록
 
 요청 변수명 | 타입 | 필수 여부 |	기본값	|설명
 --|--|--|--|--
- scode| 상점 아이디 |예시 B0084702 
- ti_token| 발생한 토큰아이디|
-mb_hp|조회한 핸드폰 번호 |
-ti_type|android, iphone| android| 아이폰인지 안드로이드 인지 키 구분을 합니다.
+ scode| 상점 아이디 |Y| |예시 B0084702 , id (2.1.id와 같은 것)
+ ti_token| 발생한 토큰아이디|Y |
+mb_hp|조회한 핸드폰 번호 |Y |
+ti_type|android, iphone|Y |android| 아이폰인지 안드로이드 인지 키 구분을 합니다.
