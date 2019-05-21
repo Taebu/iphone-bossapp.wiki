@@ -5,7 +5,9 @@ API 명	|메서드	|인증	|요청 URL	|출력 포맷|	설명
 주문현황|GET|-| http(s)://img.cashq.co.kr/api/get_order.php | JSON | 주문 정보 출력
 주문승인|GET|-| http(s)://img.cashq.co.kr/api/set_order.php | JSON | 주문 승인 가부 여부 정보 출력
 토큰기록|POST|-|https://img.cashq.co.kr/api/token/set_token.php | JSON | 토큰 기록
-
+로그인|POST|-|https://img.cashq.co.kr/api/login/get_auth.php | JSON | 로그인
+        
+   
 ## 2. 요청 변수
 
 ### 2.1. 주문현황
@@ -42,3 +44,11 @@ API 명	|메서드	|인증	|요청 URL	|출력 포맷|	설명
  ti_token| 발생한 토큰아이디|Y |
 mb_hp|조회한 핸드폰 번호 |Y |
 ti_type|android, iphone|Y |android| 아이폰인지 안드로이드 인지 키 구분을 합니다.
+
+
+### 2.4. 로그인
+
+요청 변수명 | 타입 | 필수 여부 |	기본값	|설명
+--|--|--|--|--
+ mb_id| 상점 아이디 |Y| |예시 B0084702 , id (2.1.id와 같은 것)
+ mb_password| 상점 비밀번호|Y |
