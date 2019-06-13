@@ -6,7 +6,7 @@ API 명	|메서드	|인증	|요청 URL	|출력 포맷|	설명
 주문승인|GET|-| https://img.cashq.co.kr/api/set_order.php | JSON | 주문 승인 가부 여부 정보 출력
 토큰기록|POST|-|https://img.cashq.co.kr/api/token/set_token.php | JSON | 토큰 기록
 로그인|POST|-|https://img.cashq.co.kr/api/login/get_auth.php | JSON | 로그인
-        
+상점정보|POST|-|https://img.cashq.co.kr/api/set_store.php | JSON | "설정"메뉴 추가에 따른 상점정보 변경
    
 ## 2. 요청 변수
 
@@ -64,3 +64,27 @@ mb_hp가 없으면 공백으로라도 요청 해 주어야 합니다. php 레벨
 --|--|--|--|--
  scode| 상점 아이디 |Y| |예시 B0084702
  mb_password| 상점 비밀번호|Y |
+
+### 2.4.1 로그인 반환 값
+
+요청 변수명 | 타입 | 필수 여부 |	기본값	|설명
+--|--|--|--|--
+usingtime| 매장운영시간|Y |11:00_23:00(오픈시간_종료시간) 5분단위
+store_info|안내사항|Y|안내사항에 대한 상세 내용
+delivery_amount_yn|배달요금사용여부 |Y|배달요금 사용여부 상태 변경 Y,N으로 구분
+delivery_yn|매장on/off|Y|매장을 열었는지 닫았는지 상태 변경 Y,N으로 구분
+delivery_amount|배달요금|Y|배달요금 0~10000 1000단위 상승
+
+### 2.5. 상점정보
+
+요청 변수명 | 타입 | 필수 여부 |	기본값	|설명
+--|--|--|--|--
+scode| 상점 아이디 |Y| |예시 B0084702
+usingtime| 매장운영시간|Y |11:00_23:00(오픈시간_종료시간) 5분단위
+store_info|안내사항|Y|안내사항에 대한 상세 내용
+delivery_amount_yn|배달요금사용여부 |Y|배달요금 사용여부 상태 변경 Y,N으로 구분
+delivery_yn|매장on/off|Y|매장을 열었는지 닫았는지 상태 변경 Y,N으로 구분
+delivery_amount|배달요금|Y|배달요금 0~10000 1000단위 상승
+
+
+
