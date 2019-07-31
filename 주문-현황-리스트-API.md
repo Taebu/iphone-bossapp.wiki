@@ -118,5 +118,5 @@ delivery_amount|배달요금|Y|배달요금 0~10000 1000단위 상승
 요청 변수명 | 타입 | 필수 여부 |	기본값	|설명
 --|--|--|--|--
 scode| 상점 아이디 |Y| |예시 B0084702
-order_status| 주문상태|Y | "search" 로 고정
+status| 주문상태|Y | "search" 로 고정
 searchDate|조회일|Y|날짜형식 "YYYY-MM-DD" 형태로|2019-07-31
