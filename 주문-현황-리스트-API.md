@@ -7,7 +7,7 @@ API 명	|메서드	|인증	|요청 URL	|출력 포맷|	설명
 토큰기록|POST|-|https://img.cashq.co.kr/api/token/set_token.php | JSON | 토큰 기록
 로그인|POST|-|https://img.cashq.co.kr/api/login/get_auth.php | JSON | 로그인
 상점정보|POST|-|https://img.cashq.co.kr/api/set_store.php | JSON | "설정"메뉴 추가에 따른 상점정보 변경
-상점조회|POST|-|https://img.cashq.co.kr/api/get_order.php | JSON | 날짜로 주문 조회
+주문조회|GET|-|https://img.cashq.co.kr/api/get_order.php | JSON | 날짜로 주문 조회
 
 ## 2. 요청 변수
 
