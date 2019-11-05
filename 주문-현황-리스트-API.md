@@ -2,8 +2,6 @@
 
 API 명	|메서드	|인증	|요청 URL	|출력 포맷|	설명
 --|--|--|--|--|--
-주문현황|GET|-| https://img.cashq.co.kr/api/get_order.php | JSON | 주문 정보 출력
-주문승인|GET|-| https://img.cashq.co.kr/api/set_order.php | JSON | 주문 승인 가부 여부 정보 출력
 토큰기록|POST|-|https://img.cashq.co.kr/api/token/set_token.php | JSON | 토큰 기록
 로그인|POST|-|https://img.cashq.co.kr/api/login/get_auth.php | JSON | 로그인
 상점정보|POST|-|https://img.cashq.co.kr/api/set_store.php | JSON | "설정"메뉴 추가에 따른 상점정보 변경
